@@ -1,0 +1,45 @@
+body {
+    font-size: 18px;
+    padding: 20px;
+    background-image: url('https://i.pinimg.com/736x/cf/c4/aa/cfc4aa10fbcfe701517b84b6c972fe7c.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+    color: #0c0c0c;
+    background-color: #ad5e39bb;
+
+    
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: bold;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #0a0a0a;
+    margin: auto;
+    padding: 35px;
+
+}
+
+.heading {
+    font-size: 38px;
+    background-color: #92f564cc;
+    border: solid 8px;
+    border-color: #0e0d0d;
+    padding: 50px;
+    margin: 20px;
+    text-align: center;
+
+}
+
+h2 {
+    font-size: 24px;
+    color: #361809a9;
+    margin: auto;
+    padding: 20px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
